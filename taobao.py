@@ -10,7 +10,7 @@ def crawlerTaobao(num):
         #天猫的格式
         # url = re.sub('currentPage=1','currentPage='+str(num),cp.get('taobao','url'))
         # 淘宝的格式
-        url = re.sub('currentPageNum=1', 'currentPageNum=' + str(num), cp.get('taobao', 'url'))
+        url = re.sub('pageNo=1', 'pageNo=' + str(num), cp.get('taobao', 'url'))
         headers = {
             'User-Agent':'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36',
             'Cookie':cp.get('taobao','Cookie'),
